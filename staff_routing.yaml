@@ -1,0 +1,24 @@
+# Who gets the Pabau task when the assistant hands a conversation over.
+# Give each team a staff_id (one person) and/or a team_id (a Pabau team).
+# Run `python -m app.check_pabau` to list the ids in your Pabau account.
+# Leave both blank and the task is created unassigned.
+
+medspa_coordinator:
+  label: Medspa Coordinator        # treatment enquiries and consultations
+  staff_id:
+  team_id:
+
+booking_coordinator:
+  label: Booking Coordinator       # bookings, changes, cancellations
+  staff_id:
+  team_id:
+
+clinical_team:
+  label: Clinical Team             # medical concerns (urgent ones are flagged)
+  staff_id:
+  team_id:
+
+manager:
+  label: Manager                   # complaints and complex requests
+  staff_id:
+  team_id:

@@ -1,0 +1,8 @@
+anthropic>=2.25,<3
+fastapi>=0.168
+uvicorn[standard]>=0.58
+httpx>=0.29
+pydantic>=2.14
+pydantic-settings>=2.16
+aiosqlite>=0.22
+PyYAML>=6.0
